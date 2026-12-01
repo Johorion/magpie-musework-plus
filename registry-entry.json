@@ -1,0 +1,11 @@
+{
+  "package": "magpie-musework-plus",
+  "name": "MuseWork Plus",
+  "providers": [
+    "musework"
+  ],
+  "summary": {
+    "en": "MuseWork models with function calling handled client-side, streamed text and reasoning, image input, a model catalogue, credit quotas and daily check-in.",
+    "zh": "MuseWork 的模型，函数调用在客户端执行，文本与推理流式返回，支持图片输入，另有模型目录、积分额度与每日签到。"
+  }
+}
